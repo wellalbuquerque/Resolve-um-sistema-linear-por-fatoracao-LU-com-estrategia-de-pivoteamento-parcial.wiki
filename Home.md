@@ -11,7 +11,7 @@ For Latex use this script:
 
 !jupyter nbconvert --to html Res_LU_final.ipynb
 
-#Convert and extension *.ipynb and export from for *.PDF and save in your Google Drive!!!
+#Convert and extension *.ipynb and export from for html and PDF and save in your Google Drive!!!
 !jupyter nbconvert --to pdf Res_LU_final.ipynb
 
 
